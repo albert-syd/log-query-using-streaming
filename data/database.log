@@ -1,0 +1,8 @@
+{"timestamp":"2025-10-28T09:45:12Z","service":"database","level":"info","message":"Connection pool initialized","region":"us-east-1","instance":"db-primary-01"}
+{"timestamp":"2025-10-28T10:15:23Z","service":"database","level":"warning","message":"Query execution time exceeded 1s","query_time_ms":1247,"region":"us-east-1","instance":"db-primary-01"}
+{"timestamp":"2025-10-28T10:30:45Z","service":"database","level":"error","message":"Deadlock detected on table users","table":"users","region":"us-east-1","instance":"db-primary-01"}
+{"timestamp":"2025-10-28T11:02:18Z","service":"database","level":"info","message":"Backup completed successfully","backup_size_gb":45.3,"region":"us-east-1","instance":"db-primary-01"}
+{"timestamp":"2025-10-28T12:22:34Z","service":"database","level":"warning","message":"Replication lag detected","lag_seconds":12,"region":"us-west-2","instance":"db-replica-02"}
+{"timestamp":"2025-10-28T14:55:09Z","service":"database","level":"error","message":"Connection pool exhausted","active_connections":100,"region":"us-east-1","instance":"db-primary-01"}
+{"timestamp":"2025-10-28T15:18:47Z","service":"database","level":"info","message":"Index rebuild completed","table":"transactions","duration_seconds":342,"region":"us-east-1","instance":"db-primary-01"}
+{"timestamp":"2025-10-28T16:42:11Z","service":"database","level":"critical","message":"Disk space critical - 95% used","disk_usage_percent":95,"region":"us-east-1","instance":"db-primary-01"}

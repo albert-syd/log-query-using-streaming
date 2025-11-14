@@ -1,0 +1,7 @@
+{"timestamp":"2025-10-28T10:00:03Z","service":"payments","level":"warning","message":"Payment processing slow"}
+{"timestamp":"2025-10-31T10:00:06Z","service":"payments","level":"error","message":"Payment failed - insufficient funds"}
+{"timestamp":"2025-10-26T10:00:13Z","service":"api","level":"info","message":"Response sent"}
+{"timestamp":"2025-10-23T10:00:16Z","service":"api","level":"error","message":"Database connection timeout"}
+
+{"timestamp":"2025-10-31T10:00:10Z","service":"api","level":"warning","message":"Rate limit approaching"}
+invalid

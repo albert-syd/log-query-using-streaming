@@ -1,0 +1,10 @@
+{"timestamp":"2025-10-30T10:00:01Z","service":"gateway","level":"info","message":"API request received","method":"GET","path":"/api/users","status":200,"duration_ms":45,"region":"us-east-1","request_id":"req_abc123"}
+{"timestamp":"2025-10-30T10:00:03Z","service":"gateway","level":"info","message":"API request received","method":"POST","path":"/api/orders","status":201,"duration_ms":123,"region":"us-east-1","request_id":"req_def456"}
+{"timestamp":"2025-10-30T10:00:05Z","service":"gateway","level":"warning","message":"Rate limit warning","ip":"192.168.1.100","requests_count":95,"limit":100,"region":"us-east-1","request_id":"req_ghi789"}
+{"timestamp":"2025-10-30T10:00:08Z","service":"gateway","level":"error","message":"API request failed","method":"GET","path":"/api/products","status":500,"error":"Internal server error","region":"us-west-2","request_id":"req_jkl012"}
+{"timestamp":"2025-10-30T10:00:12Z","service":"gateway","level":"warning","message":"Slow API response","method":"POST","path":"/api/search","status":200,"duration_ms":3456,"threshold_ms":1000,"region":"us-east-1","request_id":"req_mno345"}
+{"timestamp":"2025-10-30T10:00:15Z","service":"gateway","level":"error","message":"Authentication failed","path":"/api/admin","ip":"203.0.113.42","reason":"Invalid JWT token","region":"us-east-1","request_id":"req_pqr678"}
+{"timestamp":"2025-10-30T10:00:18Z","service":"gateway","level":"info","message":"WebSocket connection established","client_id":"ws_client_001","region":"us-east-1","request_id":"req_stu901"}
+{"timestamp":"2025-10-30T10:00:22Z","service":"gateway","level":"warning","message":"CORS preflight rejected","origin":"http://suspicious-site.com","path":"/api/users","region":"eu-west-1","request_id":"req_vwx234"}
+{"timestamp":"2025-10-30T10:00:25Z","service":"gateway","level":"error","message":"Circuit breaker opened","downstream_service":"payments","failures":5,"region":"us-east-1","request_id":"req_yz567"}
+{"timestamp":"2025-10-30T10:00:28Z","service":"gateway","level":"info","message":"Health check passed","checks_total":8,"checks_passed":8,"region":"us-east-1","request_id":"req_health001"}

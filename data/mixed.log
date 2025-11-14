@@ -1,0 +1,12 @@
+{"timestamp":"2025-10-31T09:00:00Z","service":"auth","level":"info","message":"User login successful","user_id":"user_100","ip":"192.168.1.50","region":"us-east-1"}
+{"timestamp":"2025-10-31T09:05:12Z","service":"payments","level":"info","message":"Payment initiated","transaction_id":"txn_abc123","amount_usd":49.99,"region":"us-east-1"}
+{"timestamp":"2025-10-31T09:05:15Z","service":"auth","level":"warning","message":"Multiple failed login attempts","user_id":"user_200","attempts":3,"ip":"198.51.100.42","region":"us-west-2"}
+malformed json entry that should be skipped
+{"timestamp":"2025-10-31T09:10:33Z","service":"database","level":"warning","message":"Slow query detected","query_time_ms":2340,"table":"orders","region":"us-east-1"}
+{"timestamp":"2025-10-31T09:15:44Z","service":"cache","level":"error","message":"Cache miss rate high","miss_rate":0.45,"region":"us-east-1"}
+{"timestamp":"2025-10-31T09:20:22Z","service":"notifications","level":"info","message":"Daily digest sent","recipients":1234,"region":"us-east-1"}
+{"incomplete":"entry"
+{"timestamp":"2025-10-31T09:25:11Z","service":"api","level":"error","message":"Upstream service timeout","upstream":"inventory","timeout_ms":5000,"region":"eu-west-1"}
+{"timestamp":"2025-10-31T09:30:05Z","service":"auth","level":"info","message":"User logout","user_id":"user_100","session_duration_minutes":30,"region":"us-east-1"}
+{"timestamp":"2025-10-31T09:35:18Z","service":"gateway","level":"critical","message":"DDoS attack detected","requests_per_second":50000,"source_ips":1234,"region":"us-east-1"}
+{"timestamp":"2025-10-31T09:40:27Z","service":"analytics","level":"info","message":"Hourly metrics computed","metrics_count":45,"region":"us-east-1"}

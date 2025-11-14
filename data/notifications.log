@@ -1,0 +1,9 @@
+{"timestamp":"2025-10-28T10:05:12Z","service":"notifications","level":"info","message":"Email sent successfully","recipient":"user@example.com","template":"welcome","region":"us-east-1"}
+{"timestamp":"2025-10-28T10:07:45Z","service":"notifications","level":"info","message":"Push notification delivered","device_id":"abc123","user_id":"user_789","region":"us-east-1"}
+{"timestamp":"2025-10-28T10:12:33Z","service":"notifications","level":"warning","message":"SMS delivery delayed","phone":"+1234567890","delay_seconds":45,"region":"us-west-2"}
+{"timestamp":"2025-10-28T10:25:18Z","service":"notifications","level":"error","message":"Email delivery failed","recipient":"invalid@domain.com","error":"Domain not found","region":"us-east-1"}
+{"timestamp":"2025-10-28T11:33:22Z","service":"notifications","level":"info","message":"Batch notification processing started","batch_size":5000,"region":"us-east-1"}
+{"timestamp":"2025-10-28T12:15:07Z","service":"notifications","level":"warning","message":"Rate limit exceeded for user","user_id":"user_456","limit":100,"region":"us-east-1"}
+{"timestamp":"2025-10-28T13:44:59Z","service":"notifications","level":"info","message":"Notification template updated","template":"password_reset","version":"v2.1","region":"us-east-1"}
+{"timestamp":"2025-10-28T14:22:31Z","service":"notifications","level":"error","message":"Push notification service unavailable","provider":"FCM","region":"eu-west-1"}
+{"timestamp":"2025-10-28T15:08:44Z","service":"notifications","level":"info","message":"Email unsubscribe processed","user_id":"user_321","category":"marketing","region":"us-east-1"}

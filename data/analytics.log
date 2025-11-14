@@ -1,0 +1,10 @@
+{"timestamp":"2025-10-29T08:00:15Z","service":"analytics","level":"info","message":"Daily aggregation job started","date":"2025-10-28","region":"us-east-1"}
+{"timestamp":"2025-10-29T08:45:33Z","service":"analytics","level":"info","message":"User event tracked","event_type":"page_view","user_id":"user_123","page":"/dashboard","region":"us-east-1"}
+{"timestamp":"2025-10-29T09:12:44Z","service":"analytics","level":"warning","message":"Metric computation lag detected","metric":"daily_active_users","lag_minutes":15,"region":"us-east-1"}
+{"timestamp":"2025-10-29T10:05:22Z","service":"analytics","level":"info","message":"A/B test variant assigned","test_id":"checkout_flow_v2","variant":"B","user_id":"user_456","region":"us-west-2"}
+{"timestamp":"2025-10-29T11:23:18Z","service":"analytics","level":"error","message":"Failed to write to data warehouse","table":"events","error":"Connection timeout","region":"us-east-1"}
+{"timestamp":"2025-10-29T12:44:09Z","service":"analytics","level":"info","message":"Conversion funnel completed","funnel":"signup_to_purchase","user_id":"user_789","duration_minutes":23,"region":"us-east-1"}
+{"timestamp":"2025-10-29T13:55:47Z","service":"analytics","level":"warning","message":"Unusual traffic spike detected","endpoint":"/api/products","requests_per_minute":15000,"region":"eu-west-1"}
+{"timestamp":"2025-10-29T14:22:11Z","service":"analytics","level":"info","message":"Report generation completed","report_type":"monthly_revenue","recipients":5,"region":"us-east-1"}
+{"timestamp":"2025-10-29T15:33:29Z","service":"analytics","level":"error","message":"ETL pipeline failed","pipeline":"user_activity","stage":"transformation","region":"us-east-1"}
+{"timestamp":"2025-10-29T16:11:50Z","service":"analytics","level":"info","message":"Real-time dashboard updated","dashboard":"executive_summary","metrics_count":12,"region":"us-east-1"}
