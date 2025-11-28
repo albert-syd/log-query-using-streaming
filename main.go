@@ -8,9 +8,9 @@ import (
 	"os"
 	"sync"
 
-	"github.com/albert-syd/cmd-log-processor/internal/filter"
-	"github.com/albert-syd/cmd-log-processor/internal/model"
-	"github.com/albert-syd/cmd-log-processor/internal/parser"
+	"github.com/albert-saclot/cmd-log-processor/internal/filter"
+	"github.com/albert-saclot/cmd-log-processor/internal/model"
+	"github.com/albert-saclot/cmd-log-processor/internal/parser"
 )
 
 func main() {

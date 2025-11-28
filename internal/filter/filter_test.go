@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/albert-syd/cmd-log-processor/internal/filter"
-	"github.com/albert-syd/cmd-log-processor/internal/parser"
+	"github.com/albert-saclot/cmd-log-processor/internal/filter"
+	"github.com/albert-saclot/cmd-log-processor/internal/parser"
 )
 
 func TestApplyFilters(t *testing.T) {
@@ -56,13 +56,13 @@ func TestApplyFilters(t *testing.T) {
 			name:    "should apply OR logic within single filter (comma-separated)",
 			entries: []parser.LogEntry{entry1, entry2, entry3, entry4},
 			filters: map[string][]string{"service": {"auth", "api"}}, // OR: auth OR api
-			want:    3, // entry1 (auth), entry3 (auth), entry4 (api)
+			want:    3,                                               // entry1 (auth), entry3 (auth), entry4 (api)
 		},
 		{
 			name:    "should apply AND between filters with OR within filter",
 			entries: []parser.LogEntry{entry1, entry2, entry3, entry4},
 			filters: map[string][]string{"service": {"auth", "api"}, "level": {"info"}}, // (auth OR api) AND info
-			want:    1, // only entry4 (api + info)
+			want:    1,                                                                  // only entry4 (api + info)
 		},
 		{
 			name:    "should handle OR with no matches",
@@ -97,33 +97,33 @@ func TestProcessFilters(t *testing.T) {
 		wantErr bool
 	}{
 		{
-			name: "should parse single filter",
-			args: []string{"service=auth"},
-			want: map[string][]string{"service": {"auth"}},
+			name:    "should parse single filter",
+			args:    []string{"service=auth"},
+			want:    map[string][]string{"service": {"auth"}},
 			wantErr: false,
 		},
 		{
-			name: "should parse multiple filters",
-			args: []string{"service=auth", "level=error"},
-			want: map[string][]string{"service": {"auth"}, "level": {"error"}},
+			name:    "should parse multiple filters",
+			args:    []string{"service=auth", "level=error"},
+			want:    map[string][]string{"service": {"auth"}, "level": {"error"}},
 			wantErr: false,
 		},
 		{
-			name: "should parse OR filter (comma-separated)",
-			args: []string{"service=auth,api"},
-			want: map[string][]string{"service": {"auth", "api"}},
+			name:    "should parse OR filter (comma-separated)",
+			args:    []string{"service=auth,api"},
+			want:    map[string][]string{"service": {"auth", "api"}},
 			wantErr: false,
 		},
 		{
-			name: "should parse mixed filters with OR",
-			args: []string{"service=auth,api,payments", "level=error,warning"},
-			want: map[string][]string{"service": {"auth", "api", "payments"}, "level": {"error", "warning"}},
+			name:    "should parse mixed filters with OR",
+			args:    []string{"service=auth,api,payments", "level=error,warning"},
+			want:    map[string][]string{"service": {"auth", "api", "payments"}, "level": {"error", "warning"}},
 			wantErr: false,
 		},
 		{
-			name: "should fail on invalid filter format",
-			args: []string{"invalid"},
-			want: nil,
+			name:    "should fail on invalid filter format",
+			args:    []string{"invalid"},
+			want:    nil,
 			wantErr: true,
 		},
 	}

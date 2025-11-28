@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/albert-syd/cmd-log-processor/internal/parser"
+	"github.com/albert-saclot/cmd-log-processor/internal/parser"
 )
 
 // ProcessFilters take the list of filters to apply

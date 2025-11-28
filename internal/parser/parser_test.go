@@ -6,7 +6,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/albert-syd/cmd-log-processor/internal/parser"
+	"github.com/albert-saclot/cmd-log-processor/internal/parser"
 	"github.com/google/go-cmp/cmp"
 )
 

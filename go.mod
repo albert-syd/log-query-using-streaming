@@ -1,4 +1,4 @@
-module github.com/albert-syd/cmd-log-processor
+module github.com/albert-saclot/cmd-log-processor
 
 go 1.25.2
 
